@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pl"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Loteria Wyzwań - 90 Minut Dla Polski</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Hanken+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container": "#2d1b1b",
+                      "background": "#1f0f0f",
+                      "surface-container-low": "#281717",
+                      "on-tertiary-fixed": "#002020",
+                      "on-primary-container": "#fff1f0",
+                      "surface-container-high": "#382525",
+                      "secondary-fixed": "#e2e2e2",
+                      "primary-fixed-dim": "#ffb3b3",
+                      "surface-dim": "#1f0f0f",
+                      "tertiary": "#78d6d5",
+                      "secondary": "#c6c6c7",
+                      "inverse-primary": "#bf0030",
+                      "surface-container-highest": "#443030",
+                      "secondary-container": "#454747",
+                      "primary-container": "#dc143c",
+                      "on-error-container": "#ffdad6",
+                      "on-primary-fixed-variant": "#920022",
+                      "on-tertiary-fixed-variant": "#004f4f",
+                      "surface": "#1f0f0f",
+                      "secondary-fixed-dim": "#c6c6c7",
+                      "on-secondary": "#2f3131",
+                      "error": "#ffb4ab",
+                      "tertiary-fixed-dim": "#78d6d5",
+                      "surface-bright": "#493434",
+                      "outline": "#ac8888",
+                      "on-primary-fixed": "#40000a",
+                      "on-secondary-fixed": "#1a1c1c",
+                      "on-tertiary-container": "#c9fffe",
+                      "primary-fixed": "#ffdad9",
+                      "on-primary": "#680015",
+                      "surface-tint": "#ffb3b3",
+                      "on-secondary-container": "#b4b5b5",
+                      "on-background": "#fcdbda",
+                      "on-secondary-fixed-variant": "#454747",
+                      "inverse-surface": "#fcdbda",
+                      "outline-variant": "#5c3f3f",
+                      "error-container": "#93000a",
+                      "tertiary-container": "#007d7d",
+                      "primary": "#ffb3b3",
+                      "surface-container-lowest": "#190a0a",
+                      "tertiary-fixed": "#95f2f1",
+                      "on-error": "#690005",
+                      "on-surface": "#fcdbda",
+                      "surface-variant": "#443030",
+                      "on-tertiary": "#003737",
+                      "on-surface-variant": "#e6bdbc",
+                      "inverse-on-surface": "#3f2b2b",
+                      "brutal-black": "#0a0a0a"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-desktop": "64px",
+                      "lg": "24px",
+                      "md": "16px",
+                      "xs": "4px",
+                      "unit": "4px",
+                      "margin-mobile": "20px",
+                      "xl": "48px",
+                      "sm": "8px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "display-lg": [
+                              "Anton"
+                      ],
+                      "headline-md": [
+                              "Anton"
+                      ],
+                      "label-lg": [
+                              "Hanken Grotesk"
+                      ],
+                      "headline-lg": [
+                              "Anton"
+                      ],
+                      "body-md": [
+                              "Hanken Grotesk"
+                      ],
+                      "body-lg": [
+                              "Hanken Grotesk"
+                      ],
+                      "headline-lg-mobile": [
+                              "Anton"
+                      ],
+                      "label-sm": [
+                              "Hanken Grotesk"
+                      ]
+              },
+              "fontSize": {
+                      "display-lg": [
+                              "80px",
+                              {
+                                      "lineHeight": "1.0",
+                                      "letterSpacing": "0.02em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-lg": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "0.1em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "0.02em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "36px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "0.02em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "700"
+                              }
+                      ]
+              }
+            },
+          }
+        }
+    </script>
+<style>
+        .noise-bg {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.05;
+            mix-blend-mode: overlay;
+        }
+        .brutal-shadow {
+            box-shadow: 4px 4px 0px 0px #ffffff;
+        }
+        .brutal-shadow-red {
+            box-shadow: 4px 4px 0px 0px #dc143c;
+        }
+        .brutal-border {
+            border: 4px solid #ffffff;
+        }
+        .brutal-border-red {
+            border: 4px solid #dc143c;
+        }
+        
+        .nav-item-hover:hover {
+            background-color: #dc143c;
+            color: #fff1f0;
+            transition: all 0.2s;
+        }
+    </style>
+</head>
+<body class="bg-[#0a0a0a] text-on-background font-body-md min-h-screen flex flex-col relative overflow-x-hidden">
+<div class="absolute inset-0 noise-bg pointer-events-none z-0"></div>
+<!-- TopNavBar Component -->
+<nav class="bg-background dark:bg-background border-b-4 border-primary-container dark:border-primary shadow-[4px_4px_0px_0px_rgba(220,20,60,1)] flex justify-between items-center w-full px-margin-desktop py-md max-w-full relative z-20 hidden md:flex">
+<div class="flex items-center gap-lg">
+<a class="font-display-lg text-headline-md text-primary-container dark:text-primary italic hover:opacity-80 transition-opacity" href="#">
+                90 MINUT DLA POLSKI
+            </a>
+<div class="flex gap-md ml-lg">
+<a class="font-headline-md text-headline-md uppercase tracking-tighter text-on-background dark:text-on-background opacity-80 hover:opacity-100 px-sm py-xs nav-item-hover" href="#">STRZELNICA</a>
+<a class="font-headline-md text-headline-md uppercase tracking-tighter text-primary-container dark:text-primary border-b-4 border-primary-container dark:border-primary pb-1 px-sm py-xs" href="#">WYZWANIA</a>
+<a class="font-headline-md text-headline-md uppercase tracking-tighter text-on-background dark:text-on-background opacity-80 hover:opacity-100 px-sm py-xs nav-item-hover" href="#">LIDERZY</a>
+<a class="font-headline-md text-headline-md uppercase tracking-tighter text-on-background dark:text-on-background opacity-80 hover:opacity-100 px-sm py-xs nav-item-hover" href="#">GALERIA</a>
+</div>
+</div>
+<div class="flex items-center gap-md">
+<button class="brutal-border px-lg py-sm font-label-lg text-label-lg text-on-background uppercase tracking-widest hover:bg-on-background hover:text-background transition-colors brutal-shadow">
+                ZALOGUJ
+            </button>
+</div>
+</nav>
+<!-- BottomNavBar for Mobile -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center bg-background border-t-4 border-primary-container">
+<a class="flex flex-col items-center justify-center text-on-background opacity-70 p-2 hover:bg-surface-container-high transition-colors w-1/4" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 0;">home</span>
+<span class="font-label-sm text-label-sm uppercase">START</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container p-2 border-x-2 border-on-primary-container active:bg-primary-fixed-dim transition-all w-1/4" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">emoji_events</span>
+<span class="font-label-sm text-label-sm uppercase">WYZWANIA</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-background opacity-70 p-2 hover:bg-surface-container-high transition-colors w-1/4" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 0;">workspace_premium</span>
+<span class="font-label-sm text-label-sm uppercase">RANKING</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-background opacity-70 p-2 hover:bg-surface-container-high transition-colors w-1/4" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 0;">person</span>
+<span class="font-label-sm text-label-sm uppercase">PROFIL</span>
+</a>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full px-margin-mobile md:px-margin-desktop py-xl flex flex-col items-center relative z-10 pb-32 md:pb-xl">
+<!-- Hero Header -->
+<header class="text-center mb-xl max-w-4xl w-full">
+<h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg uppercase text-on-background mb-sm leading-none brutal-text-shadow">
+                LOTERIA WYZWAŃ:<br/>WYBIERZ SWÓJ MECZ O ŻYCIE
+            </h1>
+<p class="font-body-lg text-body-lg text-primary-fixed-dim border-b-4 border-primary-container inline-block pb-1 uppercase tracking-widest font-bold">
+                Niezmarnowany czas to Twój największy triumf
+            </p>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter w-full max-w-7xl">
+<!-- Left Sidebar: Filters -->
+<aside class="col-span-1 lg:col-span-3 flex flex-col gap-lg">
+<div class="bg-[#1a1a1a] p-md brutal-border flex flex-col gap-md h-full">
+<h2 class="font-headline-md text-headline-md text-on-background uppercase border-b-2 border-primary-container pb-2 mb-2">FILTRY</h2>
+<div class="flex flex-col gap-sm">
+<h3 class="font-label-lg text-label-lg text-on-surface-variant uppercase tracking-widest">LOKACJA</h3>
+<div class="flex flex-wrap gap-xs">
+<button class="px-sm py-xs border-2 border-on-background text-label-sm font-label-sm uppercase hover:bg-primary-container hover:border-primary-container hover:text-on-primary-container transition-colors">Miasto</button>
+<button class="px-sm py-xs border-2 border-on-background text-label-sm font-label-sm uppercase hover:bg-primary-container hover:border-primary-container hover:text-on-primary-container transition-colors">Wieś</button>
+<button class="px-sm py-xs border-2 border-on-background text-label-sm font-label-sm uppercase bg-on-background text-background font-bold brutal-shadow-red">Dom</button>
+</div>
+</div>
+<div class="flex flex-col gap-sm mt-md">
+<h3 class="font-label-lg text-label-lg text-on-surface-variant uppercase tracking-widest">KATEGORIA</h3>
+<div class="flex flex-wrap gap-xs">
+<button class="px-sm py-xs border-2 border-on-background text-label-sm font-label-sm uppercase hover:bg-primary-container hover:border-primary-container hover:text-on-primary-container transition-colors">Ruch</button>
+<button class="px-sm py-xs border-2 border-on-background text-label-sm font-label-sm uppercase bg-on-background text-background font-bold brutal-shadow-red">Kreatywne</button>
+<button class="px-sm py-xs border-2 border-on-background text-label-sm font-label-sm uppercase hover:bg-primary-container hover:border-primary-container hover:text-on-primary-container transition-colors">Społeczne</button>
+</div>
+</div>
+<div class="flex flex-col gap-sm mt-md">
+<h3 class="font-label-lg text-label-lg text-on-surface-variant uppercase tracking-widest">POZIOM</h3>
+<div class="flex flex-wrap gap-xs">
+<button class="px-sm py-xs border-2 border-on-background text-label-sm font-label-sm uppercase hover:bg-primary-container hover:border-primary-container hover:text-on-primary-container transition-colors">Leniwy</button>
+<button class="px-sm py-xs border-2 border-on-background text-label-sm font-label-sm uppercase bg-on-background text-background font-bold brutal-shadow-red">Średni</button>
+<button class="px-sm py-xs border-2 border-on-background text-label-sm font-label-sm uppercase hover:bg-primary-container hover:border-primary-container hover:text-on-primary-container transition-colors">Hardcore</button>
+</div>
+</div>
+</div>
+</aside>
+<!-- Center: Interactive Lottery Card -->
+<div class="col-span-1 lg:col-span-6 flex flex-col items-center justify-center">
+<div class="bg-[#1a1a1a] w-full brutal-border-red brutal-shadow p-lg md:p-xl relative overflow-hidden group">
+<!-- Decorative Icon bg -->
+<div class="absolute -right-16 -top-16 opacity-10 pointer-events-none">
+<img alt="" class="w-64 h-64 grayscale contrast-200" src="https://lh3.googleusercontent.com/aida/AP1WRLvuoKs6BjlPEdowsoj2iO-4U-HCxXDYmfa1ppFtnQtBRO2g6k1QTRpQmWs_OXYBbuVtyGpscJCFRE2-UZPYxDJwe9rGI5tDKDJNr-QJyggiMhxYntgnfCKEaZ320fysMlFkmpCwQxw-JuAWFhDhkxcqljll0zl-17g9e7wBtdx6BrXi1X0TpmJsor7r7CeZcS6ROFo9v72WvKVXgmEVm_qMY9agnvlnqpNrqvoRhozzLujRRTgcVTSrJU4"/>
+</div>
+<div class="relative z-10 flex flex-col items-center text-center gap-md">
+<span class="bg-primary-container text-on-primary-container font-label-sm text-label-sm uppercase px-sm py-xs border-2 border-on-primary-container self-center">WYLOSOWANE WYZWANIE</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-background uppercase leading-tight mt-sm">
+                            MISJA: AMBASADOR LOKALNEJ HISTORII
+                        </h2>
+<div class="bg-surface-container-high border-l-4 border-primary-container p-md text-left w-full mt-sm">
+<p class="font-body-md text-body-md text-on-surface">
+                                Znajdź najbliższy pomnik lub tablicę pamiątkową, o której nic nie wiesz. Przeczytaj napis, zrób zdjęcie i dowiedz się kim był bohater. Poświęć mu 90 minut refleksji.
+                            </p>
+</div>
+<div class="flex items-center gap-sm mt-md bg-surface p-sm border-2 border-on-surface-variant w-full justify-center">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">military_tech</span>
+<span class="font-label-lg text-label-lg text-on-background uppercase">NAGRODA: Odznaka Strażnika Pamięci</span>
+</div>
+<button class="mt-lg w-full bg-primary-container text-on-primary-container font-headline-md text-headline-md uppercase py-sm px-lg brutal-border hover:bg-inverse-primary active:translate-y-1 active:translate-x-1 transition-all flex items-center justify-center gap-sm brutal-shadow">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">casino</span>
+                            LOSUJ PONOWNIE
+                        </button>
+<button class="mt-sm w-full bg-transparent text-on-background font-label-lg text-label-lg uppercase py-sm px-lg border-2 border-on-background hover:bg-on-background hover:text-background transition-colors">
+                            AKCEPTUJĘ WYZWANIE
+                        </button>
+</div>
+</div>
+</div>
+<!-- Right Sidebar: Motivational -->
+<aside class="col-span-1 lg:col-span-3 flex flex-col gap-lg">
+<div class="bg-primary-container text-on-primary-container p-md brutal-border-red brutal-shadow h-full flex flex-col">
+<h2 class="font-headline-md text-headline-md uppercase border-b-2 border-on-primary-container pb-2 mb-md flex items-center gap-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+                        DLACZEGO WARTO?
+                    </h2>
+<ul class="flex flex-col gap-md">
+<li class="flex items-start gap-sm group">
+<span class="material-symbols-outlined mt-1 text-on-primary-container group-hover:scale-125 transition-transform" style="font-variation-settings: 'FILL' 1;">bolt</span>
+<div>
+<h4 class="font-label-lg text-label-lg uppercase mb-xs">Trwałe wspomnienia</h4>
+<p class="font-body-sm text-sm opacity-90">Buduj kapitał doświadczeń, którego nikt Ci nie odbierze.</p>
+</div>
+</li>
+<li class="w-full h-[2px] bg-on-primary-container opacity-30"></li>
+<li class="flex items-start gap-sm group">
+<span class="material-symbols-outlined mt-1 text-on-primary-container group-hover:scale-125 transition-transform" style="font-variation-settings: 'FILL' 1;">visibility</span>
+<div>
+<h4 class="font-label-lg text-label-lg uppercase mb-xs">Nauka doceniania</h4>
+<p class="font-body-sm text-sm opacity-90">Zauważaj bohaterstwo w codzienności i lokalnym otoczeniu.</p>
+</div>
+</li>
+<li class="w-full h-[2px] bg-on-primary-container opacity-30"></li>
+<li class="flex items-start gap-sm group">
+<span class="material-symbols-outlined mt-1 text-on-primary-container group-hover:scale-125 transition-transform" style="font-variation-settings: 'FILL' 1;">flag</span>
+<div>
+<h4 class="font-label-lg text-label-lg uppercase mb-xs">Realna zmiana</h4>
+<p class="font-body-sm text-sm opacity-90">Każde 90 minut to krok do lepszej wersji siebie i społeczności.</p>
+</div>
+</li>
+</ul>
+<div class="mt-auto pt-lg text-center">
+<img alt="" class="w-24 h-24 mx-auto mb-sm opacity-80 mix-blend-luminosity" src="https://lh3.googleusercontent.com/aida/AP1WRLssE2TUjARqRgCwg9PgO4pNRSwix6c5SZ8F0gFxS4PFfUkUk4Amn39iG3lem5Q3N7InG_TtbhE-R01cIJXYRohNUjaClj-gTKsAJ4sBfEAsPi7e9Aw8DXoQrjMPA5L6dtJNXeMwcPYdAe3CT0xlBe5XLazNQI97k307McNsPxSxBUWRqf6uOPmkxF4Js7tXxa6-78c6IbCqjD7vNGcIZmmGTqBnVa03PMobOunnx4PIBqchyYTFPdv-5j4"/>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<!-- Footer Component -->
+<footer class="bg-surface-container-highest dark:bg-surface-container-highest border-t-4 border-primary-container w-full mt-xl px-margin-desktop py-lg flex flex-col items-center gap-md relative z-20 pb-24 md:pb-lg">
+<div class="text-primary-container font-headline-md uppercase text-center mb-sm">
+            90 MINUT DLA POLSKI
+        </div>
+<div class="flex flex-wrap justify-center gap-md md:gap-lg mb-sm">
+<a class="font-label-sm text-label-sm tracking-widest text-on-surface opacity-60 hover:text-primary-container transition-colors uppercase" href="#">REGULAMIN</a>
+<a class="font-label-sm text-label-sm tracking-widest text-on-surface opacity-60 hover:text-primary-container transition-colors uppercase" href="#">POLITYKA PRYWATNOŚCI</a>
+<a class="font-label-sm text-label-sm tracking-widest text-on-surface opacity-60 hover:text-primary-container transition-colors uppercase" href="#">KONTAKT</a>
+</div>
+<div class="font-label-sm text-label-sm tracking-widest text-on-surface opacity-40 text-center uppercase max-w-2xl">
+            © 1980-2024 DEPARTAMENT ROZWOJU KULTURY FIZYCZNEJ I TURYSTYKI. WSZELKIE PRAWA ZASTRZEŻONE.
+        </div>
+</footer>
+</body></html>

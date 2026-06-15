@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pl"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>90 MINUT DLA POLSKI - ZAGRAJ TERAZ</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Hanken+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-fixed": "#40000a",
+                    "on-tertiary-container": "#c9fffe",
+                    "primary-fixed-dim": "#ffb3b3",
+                    "on-primary-fixed-variant": "#920022",
+                    "tertiary-fixed": "#95f2f1",
+                    "tertiary": "#78d6d5",
+                    "secondary-container": "#454747",
+                    "surface-bright": "#493434",
+                    "outline": "#ac8888",
+                    "error-container": "#93000a",
+                    "on-tertiary-fixed": "#002020",
+                    "on-secondary-container": "#b4b5b5",
+                    "surface": "#1f0f0f",
+                    "secondary": "#c6c6c7",
+                    "inverse-on-surface": "#3f2b2b",
+                    "on-secondary-fixed-variant": "#454747",
+                    "secondary-fixed": "#e2e2e2",
+                    "outline-variant": "#5c3f3f",
+                    "surface-variant": "#443030",
+                    "tertiary-container": "#007d7d",
+                    "primary": "#ffb3b3",
+                    "on-primary-container": "#fff1f0",
+                    "error": "#ffb4ab",
+                    "inverse-primary": "#bf0030",
+                    "tertiary-fixed-dim": "#78d6d5",
+                    "surface-container": "#2d1b1b",
+                    "surface-container-high": "#382525",
+                    "surface-tint": "#ffb3b3",
+                    "surface-dim": "#1f0f0f",
+                    "secondary-fixed-dim": "#c6c6c7",
+                    "on-secondary-fixed": "#1a1c1c",
+                    "on-secondary": "#2f3131",
+                    "on-background": "#fcdbda",
+                    "surface-container-low": "#281717",
+                    "on-tertiary-fixed-variant": "#004f4f",
+                    "on-surface": "#fcdbda",
+                    "on-surface-variant": "#e6bdbc",
+                    "on-error": "#690005",
+                    "on-error-container": "#ffdad6",
+                    "primary-fixed": "#ffdad9",
+                    "surface-container-lowest": "#190a0a",
+                    "surface-container-highest": "#443030",
+                    "inverse-surface": "#fcdbda",
+                    "background": "#0a0a0a", // Overridden to match prompt request for #0a0a0a
+                    "on-primary": "#680015",
+                    "primary-container": "#dc143c",
+                    "on-tertiary": "#003737"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "md": "16px",
+                    "xl": "48px",
+                    "margin-desktop": "64px",
+                    "gutter": "24px",
+                    "lg": "24px",
+                    "margin-mobile": "20px",
+                    "xs": "4px",
+                    "unit": "4px",
+                    "sm": "8px"
+            },
+            "fontFamily": {
+                    "display-lg": [
+                            "Anton"
+                    ],
+                    "body-lg": [
+                            "Hanken Grotesk"
+                    ],
+                    "headline-lg": [
+                            "Anton"
+                    ],
+                    "body-md": [
+                            "Hanken Grotesk"
+                    ],
+                    "headline-md": [
+                            "Anton"
+                    ],
+                    "label-lg": [
+                            "Hanken Grotesk"
+                    ],
+                    "headline-lg-mobile": [
+                            "Anton"
+                    ],
+                    "label-sm": [
+                            "Hanken Grotesk"
+                    ]
+            },
+            "fontSize": {
+                    "display-lg": [
+                            "80px",
+                            {
+                                    "lineHeight": "1.0",
+                                    "letterSpacing": "0.02em",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "1.5",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "headline-lg": [
+                            "48px",
+                            {
+                                    "lineHeight": "1.1",
+                                    "letterSpacing": "0.02em",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "1.5",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-md": [
+                            "32px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "letterSpacing": "0.01em",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "label-lg": [
+                            "14px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "letterSpacing": "0.1em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "headline-lg-mobile": [
+                            "36px",
+                            {
+                                    "lineHeight": "1.1",
+                                    "letterSpacing": "0.02em",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "label-sm": [
+                            "12px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "letterSpacing": "0.05em",
+                                    "fontWeight": "700"
+                            }
+                    ]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        /* Neo-brutalist specific styles and utilities not covered by base config */
+        .brutal-border { border: 4px solid #fff; }
+        .brutal-border-red { border: 4px solid #dc143c; }
+        .brutal-shadow { box-shadow: 6px 6px 0px 0px #fff; }
+        .brutal-shadow-red { box-shadow: 6px 6px 0px 0px #dc143c; }
+        .brutal-shadow-hover:hover { transform: translate(2px, 2px); box-shadow: 4px 4px 0px 0px #fff; }
+        .brutal-shadow-red-hover:hover { transform: translate(2px, 2px); box-shadow: 4px 4px 0px 0px #dc143c; }
+        .brutal-shadow-active:active { transform: translate(6px, 6px); box-shadow: 0px 0px 0px 0px #fff; }
+        
+        .bg-noise {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.08'/%3E%3C/svg%3E");
+            pointer-events: none;
+        }
+
+        body {
+            background-color: #0a0a0a;
+            color: #fff;
+        }
+        
+        /* Typography overrides to ensure uppercase Anton as requested */
+        h1, h2, h3, h4, h5, h6, .font-anton {
+            font-family: 'Anton', sans-serif;
+            text-transform: uppercase;
+        }
+        
+        .bg-red-accent { background-color: #dc143c; }
+        .text-red-accent { color: #dc143c; }
+        .border-red-accent { border-color: #dc143c; }
+        
+        .bg-surface-dark { background-color: #1a1a1a; }
+    </style>
+</head>
+<body class="bg-background min-h-screen relative overflow-x-hidden selection:bg-primary-container selection:text-white">
+<!-- Grain Overlay -->
+<div class="fixed inset-0 bg-noise z-50 mix-blend-overlay"></div>
+<!-- TopNavBar (Shared Component) -->
+<nav class="docked full-width top-0 border-b-4 border-red-accent bg-background shadow-[8px_8px_0px_0px_#dc143c] z-40 relative">
+<div class="flex justify-between items-center w-full px-margin-desktop py-md max-w-none md:px-margin-desktop px-margin-mobile">
+<div class="font-display-lg text-headline-md text-white tracking-tighter uppercase flex items-center gap-sm">
+<span class="material-symbols-outlined text-red-accent" style="font-variation-settings: 'FILL' 1;">sports_soccer</span>
+                90 MINUT DLA POLSKI
+            </div>
+<div class="hidden md:flex gap-lg items-center">
+<a class="text-on-primary bg-red-accent border-2 border-white px-4 py-2 font-label-lg text-label-lg uppercase brutal-shadow hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all" href="#">STRZELNICA</a>
+<a class="text-white hover:text-red-accent transition-colors duration-200 px-4 py-2 font-label-lg text-label-lg uppercase" href="#">WYZWANIA</a>
+<a class="text-white hover:text-red-accent transition-colors duration-200 px-4 py-2 font-label-lg text-label-lg uppercase" href="#">LIDERZY</a>
+<a class="text-white hover:text-red-accent transition-colors duration-200 px-4 py-2 font-label-lg text-label-lg uppercase" href="#">GALERIA</a>
+</div>
+<button class="bg-red-accent text-white font-headline-md text-headline-md uppercase border-4 border-white px-md py-sm brutal-shadow brutal-shadow-active transition-all whitespace-nowrap hidden md:block">
+                ZAGRAJ TERAZ
+            </button>
+<button class="md:hidden text-white">
+<span class="material-symbols-outlined text-headline-md">menu</span>
+</button>
+</div>
+</nav>
+<main class="relative z-10 w-full max-w-[1440px] mx-auto pt-xl">
+<!-- Hero Section -->
+<section class="px-margin-mobile md:px-margin-desktop py-xl mb-xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+<div class="lg:col-span-6 flex flex-col gap-md z-10">
+<div class="inline-block bg-white text-background font-label-lg px-3 py-1 brutal-border border-background w-fit mb-sm">
+                        #NIEZMARNOWANYCZAS
+                    </div>
+<h1 class="font-display-lg text-display-lg leading-none md:text-[100px] text-white break-words">
+                        MUNDIAL? <br/>
+<span class="text-red-accent">SZKODA CZASU</span> <br/>
+                        NA OGLĄDANIE.
+                    </h1>
+<p class="font-body-lg text-body-lg text-secondary max-w-xl border-l-4 border-red-accent pl-md mt-sm">
+                        Podczas gdy oni oglądają 22 milionerów biegających za piłką, Ty budujesz prawdziwe wspomnienia. Wykorzystaj ten czas na produktywność, działanie i bycie z bliskimi.
+                    </p>
+<div class="mt-lg flex flex-wrap gap-md">
+<button class="bg-red-accent text-white font-headline-md px-xl py-md brutal-border brutal-shadow brutal-shadow-hover transition-all flex items-center gap-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+                            ROZPOCZNIJ WYZWANIE
+                        </button>
+</div>
+</div>
+<div class="lg:col-span-6 mt-xl lg:mt-0 relative">
+<div class="absolute -inset-4 bg-red-accent transform translate-x-4 translate-y-4 brutal-border"></div>
+<img alt="Retro TV displaying a soccer ball and Polish flag graphics" class="w-full h-auto aspect-video object-cover brutal-border relative z-10 filter contrast-125 grayscale-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAN7QWJquZ6xmuoqlG3x9OrUPa1fYBJQKlD-fBKqQXjQo_2iRXLcNdP7h99Bfw5Tz1HZ91XdSUjbSChelS4WDj_983YqbR8KLe-n_TIR9MsRWGOSq2UnubXAtAf7ZAsAfAdBgc2OJhdyguNKQ0By_NOzX_sTpGubcVUm130udjOh7bTJp1cWMMpYdgDLKkvOGvl3u3OW3JdcCTLPDNTWpSeRqRx4AF08bZHYvJjbr-Y74qgNAeMxGTmXj-4iq-V1y2fcbehUn_IZh0"/>
+</div>
+</div>
+</section>
+<!-- Marquee Separator -->
+<div class="w-full bg-red-accent brutal-border border-x-0 py-sm overflow-hidden whitespace-nowrap flex items-center mb-xl">
+<div class="animate-[marquee_20s_linear_infinite] flex gap-xl font-headline-md text-white">
+<span>ZAMIEŃ OGLĄDANIE NA DZIAŁANIE</span>
+<span class="material-symbols-outlined">star</span>
+<span>PRODUKTYWNOŚĆ</span>
+<span class="material-symbols-outlined">star</span>
+<span>TRWAŁE WSPOMNIENIA</span>
+<span class="material-symbols-outlined">star</span>
+<span>ZAMIEŃ OGLĄDANIE NA DZIAŁANIE</span>
+<span class="material-symbols-outlined">star</span>
+<span>PRODUKTYWNOŚĆ</span>
+</div>
+<style>
+                @keyframes marquee {
+                    0% { transform: translateX(0%); }
+                    100% { transform: translateX(-50%); }
+                }
+            </style>
+</div>
+<!-- How it works (Bento Grid) -->
+<section class="px-margin-mobile md:px-margin-desktop py-xl mb-xl">
+<div class="flex items-center gap-md mb-lg">
+<span class="material-symbols-outlined text-red-accent text-headline-lg">military_tech</span>
+<h2 class="font-headline-lg text-headline-lg md:text-[64px] text-white border-b-4 border-red-accent pb-sm inline-block">
+                    JAK ZOSTAĆ <span class="text-red-accent">MISTRZEM ŻYCIA</span>
+</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Step 1 -->
+<div class="bg-surface-dark p-lg brutal-border flex flex-col gap-md relative group hover:-translate-y-2 transition-transform duration-300">
+<div class="absolute top-0 right-0 bg-red-accent text-white font-headline-md px-md py-sm brutal-border border-t-0 border-r-0">01</div>
+<span class="material-symbols-outlined text-[64px] text-white group-hover:text-red-accent transition-colors">casino</span>
+<h3 class="font-headline-md text-headline-md text-white mt-auto">LOSUJ</h3>
+<p class="font-body-md text-body-md text-secondary border-t-2 border-white pt-sm">
+                        Zakręć kołem i wylosuj swoje zadanie na najbliższe 90 minut. Od sprzątania po naukę nowych umiejętności.
+                    </p>
+</div>
+<!-- Step 2 -->
+<div class="bg-red-accent p-lg brutal-border flex flex-col gap-md relative group hover:-translate-y-2 transition-transform duration-300 transform md:translate-y-4">
+<div class="absolute top-0 right-0 bg-white text-background font-headline-md px-md py-sm brutal-border border-t-0 border-r-0">02</div>
+<span class="material-symbols-outlined text-[64px] text-white" style="font-variation-settings: 'FILL' 1;">bolt</span>
+<h3 class="font-headline-md text-headline-md text-white mt-auto">RÓB</h3>
+<p class="font-body-md text-body-md text-white border-t-2 border-white pt-sm font-bold">
+                        Zamiast patrzeć w ekran, bierz się do roboty. Zegar tyka. Pokaż, że potrafisz wykorzystać ten czas lepiej.
+                    </p>
+</div>
+<!-- Step 3 -->
+<div class="bg-surface-dark p-lg brutal-border flex flex-col gap-md relative group hover:-translate-y-2 transition-transform duration-300 md:translate-y-8">
+<div class="absolute top-0 right-0 bg-red-accent text-white font-headline-md px-md py-sm brutal-border border-t-0 border-r-0">03</div>
+<span class="material-symbols-outlined text-[64px] text-white group-hover:text-red-accent transition-colors">emoji_events</span>
+<h3 class="font-headline-md text-headline-md text-white mt-auto">WYGRYWAJ</h3>
+<p class="font-body-md text-body-md text-secondary border-t-2 border-white pt-sm">
+                        Zdobywaj punkty, pnij się w tabeli i buduj poczucie własnej wartości. Twój czas, Twoje zwycięstwo.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Challenge Generator & Leaderboard (Asymmetric Layout) -->
+<section class="px-margin-mobile md:px-margin-desktop py-xl mb-xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Challenge Generator -->
+<div class="lg:col-span-7 bg-white brutal-border p-md md:p-xl flex flex-col items-center text-center brutal-shadow-red relative overflow-hidden">
+<!-- Decorative background element -->
+<span class="material-symbols-outlined absolute -right-20 -bottom-20 text-[300px] text-background opacity-10" style="font-variation-settings: 'FILL' 1;">sports_soccer</span>
+<div class="bg-background text-white font-label-lg px-4 py-1 brutal-border border-background w-fit mb-lg z-10">
+                        LOTERIA WYZWAŃ
+                    </div>
+<h2 class="font-headline-lg text-headline-lg md:text-[56px] text-background mb-md z-10 leading-tight">
+                        GOTOWY NA <br/><span class="text-red-accent">SWÓJ MECZ?</span>
+</h2>
+<div class="w-full bg-surface-dark brutal-border p-xl my-lg relative z-10 flex items-center justify-center min-h-[200px]">
+<p class="font-headline-md text-headline-md text-white animate-pulse" id="challenge-display">
+                            KLIKNIJ ABY WYLOSOWAĆ WYZWANIE
+                        </p>
+</div>
+<button class="bg-red-accent text-white font-display-lg text-[40px] px-xl py-lg brutal-border border-background w-full brutal-shadow-hover transition-all mt-auto z-10 flex items-center justify-center gap-md" onclick="document.getElementById('challenge-display').innerText = 'UPORZĄDKUJ SWOJE BIURKO I ZDJĘCIA (90 MIN)'">
+                        STRZELAJ W CZAS
+                        <span class="material-symbols-outlined text-[40px]" style="font-variation-settings: 'FILL' 1;">sports_score</span>
+</button>
+</div>
+<!-- Leaderboard & Diploma -->
+<div class="lg:col-span-5 flex flex-col gap-gutter">
+<!-- Leaderboard -->
+<div class="bg-surface-dark brutal-border p-md md:p-lg flex flex-col">
+<div class="flex justify-between items-end border-b-4 border-red-accent pb-sm mb-md">
+<h3 class="font-headline-md text-headline-md text-white">TABELA LIGOWA<br/><span class="text-red-accent text-[24px]">MISTRZÓW ŻYCIA</span></h3>
+<span class="material-symbols-outlined text-white text-[32px]">leaderboard</span>
+</div>
+<div class="flex flex-col gap-sm">
+<div class="flex items-center justify-between p-sm bg-red-accent brutal-border text-white">
+<div class="flex items-center gap-md">
+<span class="font-headline-md w-8">1.</span>
+<span class="font-body-lg font-bold">Jan K.</span>
+</div>
+<span class="font-headline-md">450 PKT</span>
+</div>
+<div class="flex items-center justify-between p-sm border-2 border-white text-white hover:bg-white hover:text-background transition-colors cursor-pointer">
+<div class="flex items-center gap-md">
+<span class="font-headline-md w-8 text-secondary">2.</span>
+<span class="font-body-lg">Anna P.</span>
+</div>
+<span class="font-headline-md text-red-accent">320 PKT</span>
+</div>
+<div class="flex items-center justify-between p-sm border-2 border-white text-white hover:bg-white hover:text-background transition-colors cursor-pointer">
+<div class="flex items-center gap-md">
+<span class="font-headline-md w-8 text-secondary">3.</span>
+<span class="font-body-lg">Michał W.</span>
+</div>
+<span class="font-headline-md text-red-accent">290 PKT</span>
+</div>
+<div class="flex items-center justify-between p-sm border-2 border-secondary text-secondary opacity-50">
+<div class="flex items-center gap-md">
+<span class="font-headline-md w-8">4.</span>
+<span class="font-body-lg">...</span>
+</div>
+<span class="font-headline-md">---</span>
+</div>
+</div>
+</div>
+<!-- Diploma Preview -->
+<div class="bg-red-accent brutal-border p-md relative overflow-hidden flex-grow flex flex-col justify-center min-h-[250px] group">
+<div class="absolute top-4 right-4 bg-white text-background font-label-lg px-2 py-1 brutal-border z-20">
+                            TWÓJ CEL
+                        </div>
+<img alt="Golden trophy with Polish flag ribbons on a brutalist concrete background" class="absolute inset-0 w-full h-full object-cover mix-blend-multiply opacity-80 group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyCyMzXpKhja_iC4YNSGoyrt3UOMbm4hFf8tD9u2C09F5f0DR-j9YqkBcHc4VmVPf2DS8xbQQ7rKOlLiXNbGSIH4ZelTZL0Uoj5TvoyVrE8IFUZndLviY6zgtf71mzUesmBgytQPRQv28P2b97rX7rbaHAx3Iazkqzw8tb4f47M8f6VghB7IP4_LhuvGpqeCXPGBu-Y6SMmhEWYujKE6uV9pmRusTAf7rbBe2KfUsMJsSmqFGiJqm-AKESrUnM-f-3n4zyzatenFA"/>
+<div class="relative z-10 bg-background/90 p-md brutal-border mt-auto backdrop-blur-sm">
+<h4 class="font-headline-md text-white border-b-2 border-red-accent pb-xs mb-sm">DYPLOM ZWYCIĘZCY</h4>
+<p class="font-body-sm text-secondary">Ukończ 5 wyzwań, aby odblokować oficjalny certyfikat niezamarnowanego czasu.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Gratitude Corner (Full Width Banner) -->
+<section class="px-margin-mobile md:px-margin-desktop py-xl mb-xl">
+<div class="bg-surface-dark brutal-border border-red-accent p-lg md:p-xl flex flex-col md:flex-row items-center justify-between gap-lg relative">
+<!-- Background Pattern -->
+<div class="absolute inset-0 opacity-10" style="background-image: repeating-linear-gradient(45deg, #dc143c 0, #dc143c 2px, transparent 2px, transparent 8px);"></div>
+<div class="relative z-10 flex-1">
+<h2 class="font-display-lg text-[48px] md:text-[80px] text-white leading-none mb-md">
+                        DOCEŃ TO,<br/>CO <span class="text-red-accent">POLSKIE</span>.
+                    </h2>
+<p class="font-body-lg text-secondary max-w-lg">
+                        Nie potrzebujemy zagranicznych stadionów, by poczuć dumę. Prawdziwe zwycięstwa odnosimy w naszych domach, budując relacje i pracując nad sobą.
+                    </p>
+</div>
+<div class="relative z-10 flex flex-col gap-md items-center justify-center bg-background brutal-border p-lg transform rotate-2">
+<span class="material-symbols-outlined text-[80px] text-red-accent" style="font-variation-settings: 'FILL' 1;">volunteer_activism</span>
+<div class="font-headline-md text-white text-center">
+<span class="text-red-accent block text-[48px]">100%</span>
+                        DOCENIANIA
+                    </div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="w-full border-t-4 border-red-accent bg-surface-container-lowest mt-xl relative z-40">
+<div class="w-full px-margin-desktop py-xl flex flex-col md:flex-row justify-between items-center gap-lg max-w-[1440px] mx-auto">
+<div class="font-headline-md text-headline-md text-white uppercase flex items-center gap-xs">
+<span class="material-symbols-outlined text-red-accent">sports_soccer</span>
+                90 MINUT DLA POLSKI
+            </div>
+<div class="flex flex-wrap justify-center gap-lg">
+<a class="text-white hover:text-red-accent hover:underline transition-colors font-label-sm text-label-sm uppercase tracking-widest" href="#">POLITYKA PRYWATNOŚCI</a>
+<a class="text-white hover:text-red-accent hover:underline transition-colors font-label-sm text-label-sm uppercase tracking-widest" href="#">REGULAMIN</a>
+<a class="text-white hover:text-red-accent hover:underline transition-colors font-label-sm text-label-sm uppercase tracking-widest" href="#">KONTAKT URZĘDOWY</a>
+</div>
+<div class="font-label-sm text-label-sm uppercase tracking-widest text-secondary text-center md:text-right">
+                © 1982 DEPARTAMENT SPORTU I ZWYCIĘSTWA.<br/>WSZELKIE PRAWA ZASTRZEŻONE.
+            </div>
+</div>
+</footer>
+</body></html>
